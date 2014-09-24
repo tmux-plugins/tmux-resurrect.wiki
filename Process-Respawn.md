@@ -41,7 +41,7 @@ Only a conservative list of programs is restored by default:<br/>
 
 What programs are running?  There are several strategies for determining that.
 
-    `set -g @resurrect-save-command-strategy 'gdb'`
+    set -g @resurrect-save-command-strategy 'gdb'
 
 ##### gdb
 This is the most accurate way, but only works on linux and requires additional installation.  It can duplicate the exact command that was used as it looks at a bash window's history.  [[Installation Instructions|gdb-Strategy]]
