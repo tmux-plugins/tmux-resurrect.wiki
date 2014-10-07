@@ -2,7 +2,7 @@ This page tries to explain the "first window not restored" issue some users have
 
 Here's the video that reproduces and explains the "problem":
 
-[![screencast screenshot](/video/screencast_img.png)](https://vimeo.com/108223630)
+[![screencast screenshot](https://raw.githubusercontent.com/tmux-plugins/tmux-resurrect/master/video/issue_vid.png)](https://vimeo.com/108223630)
 
 **TL;DR**
 
