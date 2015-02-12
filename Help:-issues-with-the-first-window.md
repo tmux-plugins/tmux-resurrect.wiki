@@ -1,3 +1,5 @@
+**Update:** this is now fixed. Just update `tmux-resurrect` to the latest version and things should just work.
+
 This page tries to explain the "first window not restored" issue some users have reported.
 
 Here's the video that reproduces and explains the "problem":
